@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Reality Quiz Brasil</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: radial-gradient(circle, #1a001a, #000);
+  color: white;
+}
+
+h1 {
+  color: #c300ff;
+  text-shadow: 0 0 15px purple;
+}
+
+button {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 260px;
+  border-radius: 10px;
+  border: none;
+  background: #8000ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a64dff;
+}
+
+#codigoBox {
+  display: none;
+  margin-top: 20px;
+}
+
+input {
+  width: 340px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  border: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🏠 Reality Quiz Brasil</h1>
+<h3>De qual reality é esse participante?</h3>
+
+<h2 id="nome"></h2>
+
+<div id="opcoes"></div>
+
+<h3 id="pontos">Pontos: 0</h3>
+<h2 id="resultado"></h2>
+
+<div id="codigoBox">
+  <h2>🎁 Código Secreto:</h2>
+  <input id="codigo" value="abacaxi não faz xixi na cama" readonly>
+  <br><br>
+  <button onclick="copiarCodigo()">📋 Copiar Código</button>
+</div>
+
+<script>
+
+let pontos = 0;
+let atual = 0;
+
+const perguntas = [
+  {
+    nome
